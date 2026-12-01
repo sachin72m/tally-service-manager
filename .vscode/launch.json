@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Tally Import Manager",
+            "request": "launch",
+            "mainClass": "com.tally.backgroundservice.Main",
+            "projectName": "backgroundservice"
+        }
+    ]
+}
