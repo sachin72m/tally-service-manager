@@ -1,4 +1,4 @@
-target/
-config/
-logs/
-app.lock
+/target/
+/config/
+/logs/
+/app.lock
